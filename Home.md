@@ -14,7 +14,7 @@ Below is a screenshot of the main window (in version 0.95.10) currently editing 
 ## Get AutoKey
 To see if your distribution packages AutoKey, please visit [this page](https://github.com/autokey/autokey/wiki/Current-Linux-distributions-shipping-AutoKey).
 
-Refer to [Installing AutoKey](https://github.com/autokey/autokey/wiki/Installing) for instructions on how to install AutoKey. If you want to build your own packages for installation using your package manager, see the [Packaging](https://github.com/autokey/autokey/wiki/Packaging) page.
+Refer to [Installing AutoKey](Installing) for instructions on how to install AutoKey. If you want to build your own packages for installation using your package manager, see the [Packaging](https://github.com/autokey/autokey/wiki/Packaging) page.
 
 ## Use AutoKey
 AutoKey is not meant to be used as a general Python IDE. It lacks full debugger support and a lot more. If you wish, you can use your favorite Python IDE to edit your AutoKey scripts.

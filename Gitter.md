@@ -50,7 +50,7 @@ Once a post has been made, you can click on the hamburger icon (...) that appear
 
 We are very flexible as to what you can post on Gitter. It doesn't have to be strictly about AutoKey concerns, but that is the main focus.
 
-Keep in mind that there is no usable facility for searching through our content on Gitter, so any coding gems or sage advice will quickly be lost. When you have valuable content to share it is usually better to post on our [forum](https://groups.google.com/forum/#!forum/autokey-users) or open/add to a [Discussion](https://github.com/autokey/autokey/discussions) or to our [wiki](https://github.com/autokey/autokey/wiki) on GitHub.
+Keep in mind that there is no usable facility for searching through our content on Gitter, so any coding gems or sage advice will quickly be lost. When you have valuable content to share it is usually better to post on our [forum](https://groups.google.com/forum/#!forum/autokey-users) or open/add to a [Discussion](https://github.com/dlk3/autokey/discussions) or to our [wiki](https://github.com/dlk3/autokey/wiki) on GitHub.
 
 If you really need to search Gitter, you can create a Matrix account and use the web interface or the Element application to access this content. Matrix has a search option.
 

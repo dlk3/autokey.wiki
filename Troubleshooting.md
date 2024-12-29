@@ -10,14 +10,14 @@
 
 When AutoKey does something unfortunate or unexpected, you can sometimes figure out what went wrong by examining the error message that AutoKey created. If that doesn't solve the problem, you can get additional help in either or both of these ways:
 
-* By creating a new issue or participating in an existing issue in [AutoKey's issue tracker](https://github.com/autokey/autokey/issues).
-* By posting a message about it on one of the platforms used by our [Community](https://github.com/autokey/autokey/wiki/Community).
+* By creating a new issue or participating in an existing issue in [AutoKey's issue tracker](https://github.com/dlk3/autokey/issues).
+* By posting a message about it on one of the platforms used by our [Community](Community).
 
 In either case, you'll want to specify the operating system you're using, the AutoKey version you're using, exactly what you did, a description of what did or didn't happen, a description of what you expected to happen, and a copy of your script or phrase. In some cases, it can also be helpful for you to provide the [AutoKey error message](#autokey-error-message) or an [AutoKey traceback](#autokey-traceback) or a [Python traceback](#python-traceback) by pasting the contents of any of those into various places in our AutoKey community in a variety of ways:
 
 * as is into [a Google Groups message](https://groups.google.com/forum/?hl=en#!forum/autokey-users)
-* as is into [the text-box that asks for the output of the AutoKey command in a new AutoKey issue](https://github.com/autokey/autokey/issues)
-* with a row of triple backticks (\```) above and below it in [a comment text-box beneath an existing AutoKey issue](https://github.com/autokey/autokey/issues) or [a Gitter message](https://app.gitter.im/#/room/#autokey_autokey:gitter.im)
+* as is into [the text-box that asks for the output of the AutoKey command in a new AutoKey issue](https://github.com/dlk3/autokey/issues)
+* with a row of triple backticks (\```) above and below it in [a comment text-box beneath an existing AutoKey issue](https://github.com/dlk3/autokey/issues) or [a Gitter message](https://app.gitter.im/#/room/#autokey_autokey:gitter.im)
 
 ## AutoKey error message
 This can be helpful when something is wrong with your AutoKey script.
@@ -136,7 +136,7 @@ As an alternative, or if you disabled / changed the hotkey, simply start AutoKey
 
 ## How can one send em dash or another Unicode special character in new, python3 version of AutoKey? 
 
-One of the many options is to use the sample script below and modify `TextToType="—"` to your desired special character (or sequence), for example `TextToType="≠≠≠"` ([source](https://github.com/autokey/autokey/issues/29#issuecomment-437426992)).
+One of the many options is to use the sample script below and modify `TextToType="—"` to your desired special character (or sequence), for example `TextToType="≠≠≠"` ([source](https://github.com/dlk3/autokey/issues/29#issuecomment-437426992)).
 ```
 OldClipboard=clipboard.get_clipboard()
 TextToType="┐(´-｀)┌"

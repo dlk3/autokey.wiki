@@ -1,5 +1,5 @@
 ## Introduction
-Anyone with a [GitHub](https://github.com/) account is welcome to contribute to the [AutoKey wiki](https://github.com/autokey/autokey/wiki). A GUI editor is provided and the [Markdown format](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) is used to format the text. Some common wiki-editing procedures are below.
+Anyone with a [GitHub](https://github.com/) account is welcome to contribute to the [AutoKey wiki](https://github.com/dlk3/autokey/wiki). A GUI editor is provided and the [Markdown format](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) is used to format the text. Some common wiki-editing procedures are below.
 
 ***
 
@@ -18,7 +18,7 @@ Anyone with a [GitHub](https://github.com/) account is welcome to contribute to 
 
 ## Create a page
 1. Log in to [GitHub](https://github.com/).
-2. Visit the [main wiki URL](https://github.com/autokey/autokey/wiki).
+2. Visit the [main wiki URL](https://github.com/dlk3/autokey/wiki).
 3. Check the **Table of Contents** on the right side to see if the page you want to create already exists.
 4. If it does, edit that page. Otherwise, click the **"New page"** button in the upper right corner of the page (note that this button is available on all the wiki pages).
 5. Type a title into the **"Title"** text-box at the top of the page.
@@ -125,7 +125,7 @@ If a wiki page you'd like to find (perhaps one you recently created) isn't liste
 9. Put an announcement about the change(s) into [the AutoKey Gitter chat room](https://gitter.im/autokey/autokey) so that others will know about it.
 
 ## Search this wiki
-Use the text box in the upper-left corner of the [https://github.com/autokey/autokey/search?type=wikis](https://github.com/autokey/autokey/search?type=wikis) page to search this wiki.
+Use the text box in the upper-left corner of the [https://github.com/dlk3/autokey/search?type=wikis](https://github.com/dlk3/autokey/search?type=wikis) page to search this wiki.
 
 ## See also
-* See also the [Contributing Code](https://github.com/autokey/autokey/wiki/Contributing-code) page for contributing code to the AutoKey project.
+* See also the [Contributing Code](Contributing-code) page for contributing code to the AutoKey project.

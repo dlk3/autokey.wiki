@@ -1,6 +1,6 @@
 ## About
 
-This file provides the steps for doing some of the tasks you may want to do when contributing to the [AutoKey project](https://github.com/autokey/autokey). The information is divided into four sections:
+This file provides the steps for doing some of the tasks you may want to do when contributing to the [AutoKey project](https://github.com/dlk3/autokey). The information is divided into four sections:
 * The **Basic GitHub Workflow** gives you an idea of what the workflow looks like.
 * The **Local** section is for things you can do on the command-line.
 * The **Remote** section is for things you can do on GitHub in your browser.
@@ -70,7 +70,7 @@ These steps take you through the basic workflow for using GitHub in your browser
 4. Open a terminal window in the directory in which you'd like to create the clone's subdirectory.
 5. Clone the AutoKey repository:
    ```
-   git clone https://github.com/autokey/autokey.git
+   git clone https://github.com/dlk3/autokey.git
    ```
 6. Press the **Enter** key to create the **autokey** subdirectory inside of the current directory.
 7. Change to the directory you just created:
@@ -92,7 +92,7 @@ These steps take you through the basic workflow for using GitHub in your browser
 2. Click the **Code** button.
 3. Click the clipboard icon to the right of the URL.
 4. Open a terminal window in the directory in which you'd like to create the clone's subdirectory.
-5. Create the clone in the **autokey** subdirectory inside the current directory: `git clone https://github.com/autokey/autokey.git`
+5. Create the clone in the **autokey** subdirectory inside the current directory: `git clone https://github.com/dlk3/autokey.git`
 
 #### Local - create a virtual machine
 

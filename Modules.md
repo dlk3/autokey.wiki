@@ -20,7 +20,7 @@ AutoKey can use internal and external modules. There are two types of modules --
 _**Note:** Examples are included below showing how modules are used. Some are for a fictional user named Dave. When following the examples, you would replace Dave's username and/or path with yours._
 
 ## Modules - internal
-You can store your Python files in AutoKey's **User Module Folder**. Any modules you put in there can be directly imported into your AutoKey scripts to add functionality without having to duplicate them in each script. AutoKey's API calls aren't available to modules by default, but [the API injector](https://github.com/autokey/autokey/issues/248) is a work-around for that.
+You can store your Python files in AutoKey's **User Module Folder**. Any modules you put in there can be directly imported into your AutoKey scripts to add functionality without having to duplicate them in each script. AutoKey's API calls aren't available to modules by default, but [the API injector](https://github.com/dlk3/autokey/issues/248) is a work-around for that.
 
 ### Choose a folder for use by AutoKey for modules
 There isn't a **User Module Folder** by default, but you can choose one in one of these ways:
@@ -142,7 +142,7 @@ my_module.testing2()
 This displays three dialogs, one after another, when the AutoKey script is run. Two were initiated by the AutoKey script and one was initiated by the Python module using the injector.
 
 ### Change the internal module
-You can change the code inside the internal module while AutoKey is running, but there's a [known issue](https://github.com/autokey/autokey/issues/747) that prevents AutoKey from noticing changes to the internal module while AutoKey is running, so you'll need to close and restart AutoKey afterwards:
+You can change the code inside the internal module while AutoKey is running, but there's a [known issue](https://github.com/dlk3/autokey/issues/747) that prevents AutoKey from noticing changes to the internal module while AutoKey is running, so you'll need to close and restart AutoKey afterwards:
 1. Close AutoKey.
 2. Open a terminal window.
 3. Type this command to check if the AutoKey process has closed:
@@ -171,7 +171,7 @@ You can change the **User Module Folder** to another one by following the steps 
 5. Save the file.
 
 ## Modules - external
-You can create and store your Python files anywhere on your system and use them as modules that you can import into your AutoKey scripts to add functionality without having to duplicate them in each script. This is done by using the **importfile** class from the **pydoc** library. AutoKey's API calls aren't available to modules by default, but [the API injector](https://github.com/autokey/autokey/issues/248) is a work-around for that.
+You can create and store your Python files anywhere on your system and use them as modules that you can import into your AutoKey scripts to add functionality without having to duplicate them in each script. This is done by using the **importfile** class from the **pydoc** library. AutoKey's API calls aren't available to modules by default, but [the API injector](https://github.com/dlk3/autokey/issues/248) is a work-around for that.
 
 ### Example 1 - external module:
 Create the ```example.py``` file on the Desktop with these contents:
@@ -265,6 +265,6 @@ mymodule.testing2()
 This displays three dialogs, one after another, when the AutoKey script is run. Two were initiated by the AutoKey script and one was initiated by the Python module using the injector.
 
 ## See also
-* See also [this AutoKey discussion](https://github.com/autokey/autokey/issues/248) about injecting API functions into user modules.
-* See also [this AutoKey discussion](https://github.com/autokey/autokey/discussions/743) about running non-local code in an AutoKey script.
-* AutoKey scripts can run other AutoKey scripts with the ```engine.run_script(...)``` API call. See the [Run an AutoKey script from another AutoKey script](https://github.com/autokey/autokey/wiki/Advanced-Scripts#run-an-autokey-script-from-another-autokey-script) section of the [Advanced Scripts](https://github.com/autokey/autokey/wiki/Advanced-Scripts) page for a description and an example.
+* See also [this AutoKey discussion](https://github.com/dlk3/autokey/issues/248) about injecting API functions into user modules.
+* See also [this AutoKey discussion](https://github.com/dlk3/autokey/discussions/743) about running non-local code in an AutoKey script.
+* AutoKey scripts can run other AutoKey scripts with the ```engine.run_script(...)``` API call. See the [Run an AutoKey script from another AutoKey script](Advanced-Scripts#run-an-autokey-script-from-another-autokey-script) section of the [Advanced Scripts](Advanced-Scripts) page for a description and an example.

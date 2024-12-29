@@ -6,9 +6,9 @@ Then uninstall AutoKey.
 
 If you are using Ubuntu 18.04 or a derivative, you can use our pre-built deb files.
 
-All our current deb files are built for Ubuntu 18.04. If you are using a different distro, install using [pip](https://github.com/autokey/autokey/wiki/Installing#pip-installation).
+All our current deb files are built for Ubuntu 18.04. If you are using a different distro, install using [pip](Installing#pip-installation).
 
-AutoKey releases are available on our [Releases](https://github.com/autokey/autokey/releases/) page.
+AutoKey releases are available on our [Releases](https://github.com/dlk3/autokey/releases/) page.
 
 Select the one you want and then download the common and gtk and/or qt debs to a directory on your system
 

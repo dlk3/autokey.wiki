@@ -39,12 +39,12 @@ AutoKey only ever stores up to the last 150 typed keys. This imposes two limitat
 # Phrases
 ## Limitations of the Undo functionality
 You can not undo phrase expansion that contain any kind of special keys, i.e. keys in AutoKey’s special key syntax `<key_name>` or `<codeXX>` where `XX` is a X11 key symbol number.
-This includes all keys listed [here](https://github.com/autokey/autokey/blob/master/lib/autokey/iomediator/key.py). For example:  `<code160>`, `<left>`, `<shift>+<left>`, `<Alt>+<F4>`, `<shift>+<insert>`, etc.
+This includes all keys listed [here](https://github.com/dlk3/autokey/blob/master/lib/autokey/iomediator/key.py). For example:  `<code160>`, `<left>`, `<shift>+<left>`, `<Alt>+<F4>`, `<shift>+<insert>`, etc.
 
 AutoKey versions ≥ 0.95.5:\
 AutoKey refuses to undo phrases containing special keys, because it cannot reliably determine how those keys alter the system state.
 
-Older versions (≤ 0.95.4, everything older than [f3f3ed05c18388eb08032b43a2e70539e0ced93c](https://github.com/autokey/autokey/commit/f3f3ed05c18388eb08032b43a2e70539e0ced93c)):\
+Older versions (≤ 0.95.4, everything older than [f3f3ed05c18388eb08032b43a2e70539e0ced93c](https://github.com/dlk3/autokey/commit/f3f3ed05c18388eb08032b43a2e70539e0ced93c)):\
 Older versions will try to undo such Phrases and most probably fail. This most probably results in the erasure of more characters than desired.
 
 ### Performing a perfect undo is sometimes not possible:
@@ -55,7 +55,7 @@ Older versions will try to undo such Phrases and most probably fail. This most p
 ## Phrase expansion
 
 - You can only place one `<cursor>` macro into a phrase.
-- If you use a `<script>` macro, your script may not alter the system state, otherwise the expansion _will_ fail. See the `Run script` section [here](https://github.com/autokey/autokey/wiki/Dynamic-Phrases,-Using-Macros-as-placeholders-in-Phrases#run-script) for additional details.
+- If you use a `<script>` macro, your script may not alter the system state, otherwise the expansion _will_ fail. See the `Run script` section [here](Dynamic-Phrases,-Using-Macros-as-placeholders-in-Phrases#run-script) for additional details.
 
 # Sticky Keys
 

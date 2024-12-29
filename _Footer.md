@@ -1,1 +1,1 @@
-[wiki home](https://github.com/autokey/autokey/wiki)
+[wiki home](https://github.com/dlk3/autokey/wiki)

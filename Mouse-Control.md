@@ -126,7 +126,7 @@ keyboard.send_keys("hello world")
 This is not implemented in AutoKey yet, but there are some work-arounds:
 * Someone on this **Ask Ubuntu** page re-bound the mouse button as a work-around: [https://askubuntu.com/questions/1223158/how-do-i-hold-down-left-click-in-autokey](https://askubuntu.com/questions/1223158/how-do-i-hold-down-left-click-in-autokey)
 * Someone on this **Ask Ubuntu** page suggested that you would need more low-level tools than AutoKey to accomplish this: [https://askubuntu.com/questions/1104340/autokey-question-how-can-i-hold-down-a-simulated-keypress-while-holding-down-th](https://askubuntu.com/questions/1104340/autokey-question-how-can-i-hold-down-a-simulated-keypress-while-holding-down-th)
-* Someone on this **GitHub** page remapped the Z key to the left mouse button as a work-around: [https://github.com/autokey/autokey/issues/243](https://github.com/autokey/autokey/issues/243)
+* Someone on this **GitHub** page remapped the Z key to the left mouse button as a work-around: [https://github.com/dlk3/autokey/issues/243](https://github.com/dlk3/autokey/issues/243)
 * Another person on the same GitHub page suggested this as a work-around if you have xdotool installed (note that you need to click the mouse button again to turn it off):
 ```python
 import subprocess
@@ -136,7 +136,7 @@ subprocess.run(["xdotool", "mousedown", "1"])
 ************************************************************************
 
 ## See also
-* There are some mouse examples that inspired the examples above on the "API Examples" page in the AutoKey wiki: [https://github.com/autokey/autokey/wiki/API-Examples#mouse](https://github.com/autokey/autokey/wiki/API-Examples#mouse)
+* There are some mouse examples that inspired the examples above on the "API Examples" page in the AutoKey wiki: [API-Examples#mouse](API-Examples#mouse)
 * See also the [mouse API](https://autokey.github.io/api/mouse.html)
 
 ************************************************************************
